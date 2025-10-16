@@ -1,0 +1,223 @@
+/*
+  Style basend on the design from Figma
+*/
+:root {
+	--bg-default: #f5f4f0;
+	--text-primary: #1b1b1b;
+	--text-secondary: #333333;
+	--text-headline: #e1624f;
+	--blue: #0c51a7;
+	--purple: #591b98;
+	--pink: #e5245e;
+	--orange: #e95e10;
+	--border-primary: #d9d9d9;
+	--radius-xl: 28px;
+	--container-w: 1120px;
+}
+
+* {
+	box-sizing: border-box;
+}
+
+html,
+body {
+	height: 100%;
+}
+
+body {
+	margin: 0;
+	font-family: "Open Sans", system-ui, -apple-system, Segoe UI, Roboto,
+		"Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji",
+		"Segoe UI Emoji";
+	background: var(--bg-default);
+	color: var(--text-primary);
+}
+
+img,
+picture,
+video,
+canvas,
+svg {
+	display: block;
+	max-width: 100%;
+}
+
+main.container {
+	position: relative;
+	max-width: var(--container-w);
+	margin-inline: auto;
+	padding: 88px 16px 40px;
+}
+
+/* Títulos e textos */
+.headline {
+	color: var(--text-headline);
+	text-transform: uppercase;
+	font-weight: 700;
+	font-size: 16px;
+	line-height: 1;
+	margin: 0 0 8px;
+}
+
+.title {
+	font-size: 36px;
+	font-weight: 700;
+	margin: 0;
+	line-height: 1;
+}
+
+.section-header {
+	margin-top: 40px;
+}
+
+.section-title {
+	font-size: 32px;
+	font-weight: 700;
+	margin: 2px 0 0;
+	line-height: 1;
+}
+
+.section-intro p {
+	font-size: 16px;
+	color: var(--text-secondary);
+	margin: 0 0 8px;
+}
+
+/************************
+  Hero
+*************************/
+.hero {
+	margin-top: 24px;
+}
+.hero__media {
+	border-radius: var(--radius-xl);
+	overflow: hidden;
+	height: clamp(240px, 50vw, 660px);
+}
+.hero__media img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+.hero__caption {
+	margin-top: 24px;
+	font-size: 16px;
+	font-style: italic;
+	color: var(--text-secondary);
+	text-align: center;
+}
+
+.divider {
+	margin: 64px 0;
+	width: 100%;
+	height: 1px;
+	background: var(--border-primary);
+	border: none;
+}
+
+/************************
+  Cards
+*************************/
+.cards {
+	list-style: none;
+	padding: 0;
+	margin: 48px 0 0;
+	display: grid;
+	gap: 48px;
+}
+
+.card {
+	display: grid;
+	gap: 20px;
+}
+
+.card__media {
+	border-radius: var(--radius-xl);
+	overflow: hidden;
+	height: clamp(200px, 40vw, 350px);
+}
+.card__media img {
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+}
+
+.card__title {
+	font-size: 28px;
+	font-weight: 700;
+	margin: 0 0 8px;
+}
+.card__index {
+	margin-right: 10px;
+}
+.card__content p {
+	color: var(--text-secondary);
+	margin: 0 0 8px;
+}
+.card__meta-title {
+	font-weight: 700;
+	color: var(--text-secondary);
+	margin-top: 8px;
+}
+
+.tags {
+	list-style-type: disc;
+}
+.tag {
+	font-weight: 700;
+}
+.tag--blue {
+	color: var(--blue);
+}
+.tag--purple {
+	color: var(--purple);
+}
+.tag--pink {
+	color: var(--pink);
+}
+.tag--orange {
+	color: var(--orange);
+}
+
+/************************
+  Outro
+*************************/
+.outro {
+	color: var(--text-secondary);
+	font-size: 16px;
+}
+.outro p {
+	text-align: center;
+}
+
+/************************
+  Credits
+*************************/
+.credits {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 4px;
+	margin-top: 40px;
+	color: var(--text-secondary);
+	font-family: "Alice", serif;
+}
+.credits__icon {
+	width: 16px;
+	height: 16px;
+}
+
+/************************
+  Responsive
+*************************/
+@media (min-width: 768px) {
+	.cards {
+		grid-template-columns: 1fr;
+	}
+}
+
+@media (min-width: 1024px) {
+	.cards {
+		grid-template-columns: 1fr; /* layout em uma coluna conforme o design original de 1120px */
+	}
+}
